@@ -1,1 +1,1 @@
-# Bili-im-Teknolojileri
+# Bilişim Teknolojileri
